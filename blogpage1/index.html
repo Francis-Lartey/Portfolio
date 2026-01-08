@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Page </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <h1>Welcome to Sylvester Beach Site </h1>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#posts">Posts</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <main id="home">
+    
+    <article id="posts" aria-labelledby="post-title">
+      <h2 id="post-title">Blog Post Title</h2>
+      <p>Welcome to my blog! This is a sample post to demonstrate the structure and features.</p>
+      
+      <img src="bea.jpg" alt="Sunrise over the ocean" width="200" height="200">
+
+    </article>
+
+    <section id="comments" aria-labelledby="comments-title">
+      <h3 id="comments-title">Comments</h3>
+      <form id="commentForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <label for="comment">Comment</label>
+        <textarea id="comment" placeholder="Your comment" rows="4" required></textarea>
+
+        <button type="submit">Post Comment</button>
+      </form>
+      <ul id="commentList" aria-live="polite"></ul>
+    </section>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2026 My Blog. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
